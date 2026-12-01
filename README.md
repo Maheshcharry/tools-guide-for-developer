@@ -2,6 +2,16 @@
 
 A practical, searchable quick-reference library for developers, engineers, students, and anyone working with technology.
 
+## Available guides
+
+| Guide | What's inside |
+|---|---|
+| [Git and GitHub](git-github/README.md) | Everyday commands, undoing mistakes, fork-and-PR workflow, GitHub CLI |
+| [Linux and Shell](linux/README.md) | Files, search, permissions, processes, disk, networking, package managers |
+| [AI and Development Tools](ai-tools/README.md) | AI assistants, APIs, local models, automation, content tools |
+
+More categories are on the way — see [Contributing](CONTRIBUTING.md) to add one.
+
 ## Why this repository exists
 
 This repository is a reminder of an idea: build one place where you can quickly find useful developer tools, commands, and workflows instead of searching through scattered notes and tutorials every time.
@@ -85,6 +95,8 @@ This is a proposed structure. Folders can be added or reorganized as the guide g
 ## Contributing and improving
 
 Add useful commands and tools as you discover them. Keep entries clear, tested where practical, and easy for another person to understand. If an entry depends on a particular version or operating system, say so.
+
+Read the [contributing guide](CONTRIBUTING.md) for the entry format and pull request steps. This project is licensed under the [MIT License](LICENSE).
 
 ## Official documentation starting points
 
