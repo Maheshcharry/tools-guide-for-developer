@@ -9,6 +9,7 @@ A practical, searchable quick-reference library for developers, engineers, stude
 | [Git and GitHub](git-github/README.md) | Everyday commands, undoing mistakes, fork-and-PR workflow, GitHub CLI |
 | [Linux and Shell](linux/README.md) | Files, search, permissions, processes, disk, networking, package managers |
 | [AI and Development Tools](ai-tools/README.md) | AI assistants, APIs, local models, automation, content tools |
+| [Jira for Beginners](project-management/jira/README.md) | Key terms, Scrum vs Kanban, first project step by step, JQL, GitHub integration |
 
 More categories are on the way — see [Contributing](CONTRIBUTING.md) to add one.
 
@@ -79,6 +80,8 @@ tools-guide-for-developer/
 ├── vscode-editors/
 ├── debugging-testing/
 ├── ai-tools/
+├── project-management/
+│   └── jira/
 └── deployment-hosting/
 ```
 
